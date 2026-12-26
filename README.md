@@ -144,6 +144,7 @@ email-evidence-tools/
 ├── extract_messages_by_address.py
 ├── label_matching_emails_via_imap.py
 ├── render_mbox_to_markdown.py
+├── run_evidence_pipeline.py
 ├── scan_mbox_for_evidence.py
 ├── strip_attachments_from_mbox.py
 ├── tests/
@@ -153,6 +154,7 @@ email-evidence-tools/
 ├── pytest.ini
 ├── LICENSE
 ├── CHANGELOG.md
+├── FUTURE_FEATURES.md
 ├── THEORY.md
 └── README.md
 ```
